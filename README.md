@@ -24,6 +24,8 @@ Desk Buddy uses an ultrasonic sensor to measure how far away you are, and change
 - HC-SR04 ultrasonic distance sensor
 - Passive buzzer
 - Breadboard and jumper wires
+- 10k potentiometer (screen contrast)
+- 220Ω resistor (backlight)
 
 ## Wiring
 
@@ -51,8 +53,18 @@ Desk Buddy uses an ultrasonic sensor to measure how far away you are, and change
 - **Making it feel alive.** I learned why `delay()` freezes everything, and how using `millis()` as a timer lets it blink and react to you at the same time.
 - Honestly, I found the whole thing really fun. Seeing it go from a blank screen to a little character that gets grumpy when you ignore it was so cool.
 
+## Real build
+
+After testing in Wokwi, I built it with my Elegoo Mega kit. The real build needed two extra parts the simulation didn't: a potentiometer to set the screen contrast and a resistor for the backlight.
+
+The main bug I hit was a wire one column off on the breadboard, which sent the contrast signal to the wrong LCD pin. Tracking that down taught me to check wiring pin by pin.
+
+
+https://github.com/user-attachments/assets/45f2ad56-7b28-40cf-930e-69a74cabccb2
+
+<img width="2160" height="2880" alt="DeskBuddy" src="https://github.com/user-attachments/assets/668fee41-8851-42fa-9689-bd8f57f2949f" />
+
+
 ## Next steps
 
-- [ ] Build the physical version
-- [ ] Add photos and a video
 - [ ] Design and 3D print a case in Tinkercad
