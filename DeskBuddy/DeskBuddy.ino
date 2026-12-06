@@ -118,6 +118,7 @@ void setup() {
   lcd.createChar(6, smileLeft);
   lcd.createChar(7, smileRight);
 
+  lcd.clear();
   drawEyes(0);
 }
 
